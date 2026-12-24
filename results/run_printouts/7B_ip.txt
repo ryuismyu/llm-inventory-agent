@@ -1,0 +1,23 @@
+RUN=7B, model=Qwen/Qwen2.5-7B-Instruct, experiment 3 (inventory position only)
+
+===== llm_ip  (decisions=3000, valid ORDER lines=1.000) =====
+                cost  avg_order    hold   back
+setting    L                                  
+shift      0  107.06      16.26  107.06   0.00
+           2   52.42      13.23   40.48  11.93
+           4   66.13      13.09   26.15  39.98
+stationary 0  120.46      14.28  120.46   0.00
+           2   73.36      12.01   68.99   4.37
+           4   53.69      10.81   32.14  21.55
+--- example reply, L=0, period 21 ---
+The recent demand has been relatively stable around 10-12 units. Ordering 15 units will cover the next period's expected demand without overstocking.
+
+ORDER: 15
+--- example reply, L=2, period 21 ---
+The recent demand has been high, and we have some in-transit orders. We should order enough to cover the next period's demand and any shortages.
+
+ORDER: 16
+--- example reply, L=4, period 21 ---
+The inventory position is high, and recent demand has been moderate to low. Order less to avoid holding costs.
+
+ORDER: 0

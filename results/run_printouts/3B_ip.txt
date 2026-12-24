@@ -1,0 +1,19 @@
+RUN=3B, model=Qwen/Qwen2.5-3B-Instruct, experiment 3 (inventory position only)
+
+===== llm_ip  (decisions=3000, valid ORDER lines=1.000) =====
+                cost  avg_order    hold   back
+setting    L                                  
+shift      0   86.51      11.99   26.21  60.30
+           2  195.16      18.82  195.16   0.00
+           4  130.65      17.77  129.58   1.06
+stationary 0   60.26       9.99   33.75  26.51
+           2  244.40      20.45  244.40   0.00
+           4  159.97      17.56  158.91   1.06
+--- example reply, L=0, period 21 ---
+The lead time is 0, so no new orders can be placed. The current demand is 7, which needs to be met from existing stock or backorders.
+ORDER: 0
+--- example reply, L=2, period 21 ---
+The current position suggests maintaining a moderate order to avoid excess stock while fulfilling the backlog. ORDER: 20
+--- example reply, L=4, period 21 ---
+The optimal decision depends on the expected demand in the next period. Given the current inventory and orders, ordering 20 units seems prudent to balance stock levels and meet demand without excessive holding costs.
+ORDER: 20

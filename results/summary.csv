@@ -1,0 +1,73 @@
+model,agent,setting,L,round,episodes,cost,optimal_cost,cost_vs_optimal
+3B,+ inventory position,shift,0,1,10,86.512,6.306,13.719
+3B,+ inventory position,shift,2,1,10,195.16,11.692,16.692
+3B,+ inventory position,shift,4,1,10,130.646,14.456,9.037
+3B,+ inventory position,stationary,0,1,10,60.264,5.538,10.882
+3B,+ inventory position,stationary,2,1,10,244.4,10.332,23.655
+3B,+ inventory position,stationary,4,1,10,159.974,12.866,12.434
+3B,plain,shift,0,1,10,54.586,6.306,8.656
+3B,plain,shift,2,1,10,121.53,11.692,10.394
+3B,plain,shift,4,1,10,168.972,14.456,11.689
+3B,plain,stationary,0,1,10,54.96,5.538,9.924
+3B,plain,stationary,2,1,10,147.324,10.332,14.259
+3B,plain,stationary,4,1,10,196.414,12.866,15.266
+3B,+ reflection,shift,0,1,5,46.048,6.468,7.119
+3B,+ reflection,shift,0,2,5,285.548,6.568,43.476
+3B,+ reflection,shift,0,3,5,215.144,6.284,34.237
+3B,+ reflection,shift,2,1,5,132.164,12.588,10.499
+3B,+ reflection,shift,2,2,5,56.908,12.204,4.663
+3B,+ reflection,shift,2,3,5,114.544,10.74,10.665
+3B,+ reflection,shift,4,1,5,164.3,16.276,10.095
+3B,+ reflection,shift,4,2,5,156.712,15.904,9.854
+3B,+ reflection,shift,4,3,5,146.712,13.104,11.196
+3B,+ reflection,stationary,0,1,5,40.628,5.496,7.392
+3B,+ reflection,stationary,0,2,5,291.012,5.976,48.697
+3B,+ reflection,stationary,0,3,5,189.096,5.36,35.279
+3B,+ reflection,stationary,2,1,5,167.0,11.18,14.937
+3B,+ reflection,stationary,2,2,5,81.732,11.344,7.205
+3B,+ reflection,stationary,2,3,5,45.4,9.236,4.916
+3B,+ reflection,stationary,4,1,5,183.036,14.544,12.585
+3B,+ reflection,stationary,4,2,5,81.012,15.192,5.333
+3B,+ reflection,stationary,4,3,5,124.168,11.348,10.942
+3B,+ OR target,shift,0,1,10,8.044,6.306,1.276
+3B,+ OR target,shift,2,1,10,19.378,11.692,1.657
+3B,+ OR target,shift,4,1,10,32.492,14.456,2.248
+3B,+ OR target,stationary,0,1,10,6.308,5.538,1.139
+3B,+ OR target,stationary,2,1,10,12.214,10.332,1.182
+3B,+ OR target,stationary,4,1,10,16.54,12.866,1.286
+7B,+ inventory position,shift,0,1,10,107.058,6.306,16.977
+7B,+ inventory position,shift,2,1,10,52.418,11.692,4.483
+7B,+ inventory position,shift,4,1,10,66.132,14.456,4.575
+7B,+ inventory position,stationary,0,1,10,120.464,5.538,21.752
+7B,+ inventory position,stationary,2,1,10,73.364,10.332,7.101
+7B,+ inventory position,stationary,4,1,10,53.69,12.866,4.173
+7B,plain,shift,0,1,10,139.532,6.306,22.127
+7B,plain,shift,2,1,10,47.584,11.692,4.07
+7B,plain,shift,4,1,10,71.974,14.456,4.979
+7B,plain,stationary,0,1,10,151.17,5.538,27.297
+7B,plain,stationary,2,1,10,64.842,10.332,6.276
+7B,plain,stationary,4,1,10,95.326,12.866,7.409
+7B,+ reflection,shift,0,1,5,141.548,6.468,21.884
+7B,+ reflection,shift,0,2,5,48.004,6.568,7.309
+7B,+ reflection,shift,0,3,5,26.176,6.284,4.165
+7B,+ reflection,shift,2,1,5,70.724,12.588,5.618
+7B,+ reflection,shift,2,2,5,66.404,12.204,5.441
+7B,+ reflection,shift,2,3,5,47.336,10.74,4.407
+7B,+ reflection,shift,4,1,5,85.576,16.276,5.258
+7B,+ reflection,shift,4,2,5,126.984,15.904,7.984
+7B,+ reflection,shift,4,3,5,82.544,13.104,6.299
+7B,+ reflection,stationary,0,1,5,170.552,5.496,31.032
+7B,+ reflection,stationary,0,2,5,55.424,5.976,9.274
+7B,+ reflection,stationary,0,3,5,53.084,5.36,9.904
+7B,+ reflection,stationary,2,1,5,70.304,11.18,6.288
+7B,+ reflection,stationary,2,2,5,79.908,11.344,7.044
+7B,+ reflection,stationary,2,3,5,62.528,9.236,6.77
+7B,+ reflection,stationary,4,1,5,105.528,14.544,7.256
+7B,+ reflection,stationary,4,2,5,81.36,15.192,5.355
+7B,+ reflection,stationary,4,3,5,65.28,11.348,5.753
+7B,+ OR target,shift,0,1,10,7.818,6.306,1.24
+7B,+ OR target,shift,2,1,10,20.1,11.692,1.719
+7B,+ OR target,shift,4,1,10,32.49,14.456,2.248
+7B,+ OR target,stationary,0,1,10,6.012,5.538,1.086
+7B,+ OR target,stationary,2,1,10,12.27,10.332,1.188
+7B,+ OR target,stationary,4,1,10,16.508,12.866,1.283
